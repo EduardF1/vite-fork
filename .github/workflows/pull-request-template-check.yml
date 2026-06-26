@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: warpdotdev/oz-agent-action@ce1621abf6a8ed8afdd4e4cc994545ede8fe1c6f # v1
+      - uses: warpdotdev/oz-agent-action@9b98ba45ef4f651e657ef6410e69949b288ea7ab # v1
         id: agent
         with:
           prompt: |
